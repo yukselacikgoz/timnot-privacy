@@ -1,4 +1,4 @@
-# timnot-pivacy
+# timnot-privacy
 Timnot — Gizlilik Politikası / Privacy Policy
 Last updated / Son güncelleme: 2026
 
