@@ -156,10 +156,10 @@ duyurulabilir.
 9. İLETİŞİM
 
 Gizlilik politikasına ilişkin sorularınız için:
-[yukselacikgoz@∟hotmail.com]
+[yukselacikgoz@hotmail.com]
 
 
 9. CONTACT
 
 For questions regarding this privacy policy:
-[yukselacikgoz@∟hotmail.com]
+[yukselacikgoz@hotmail.com]
